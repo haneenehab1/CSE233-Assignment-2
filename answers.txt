@@ -1,0 +1,50 @@
+ - Assignment 2
+#Operating Systems
+
+
+- Exercise 1: fork()
+
+The `fork()` function creates a child process from the parent process. We used `getpid()` to print the PID of each process.
+
+- 0: Child process.
+- Positive value: Parent process.
+- -1: Fork failed.
+
+- Exercise 2: Background Processes
+
+We use `&` to run a process in the background.
+
+Example: `sleep 300 &`
+
+We use `jobs` to see background processes.
+
+- Exercise 3: Stopping Processes
+
+We use `ps aux` to see running processes and `grep` to find a specific process.
+
+We use `kill PID` to stop a process.
+
+- Exercise 4: Pause and Resume
+
+- `kill -STOP PID`: Pauses a process.
+- `kill -CONT PID`: Resumes a process.
+
+- Exercise 5: Linker
+
+The linker connects different C files to create one executable program.
+
+In our example, `file2.c` calls the `hello()` function from `file1.c`. We compiled both files using GCC and then changed the message in `file1.c` to see the new output.
+
+- Exercise 6: Loader
+
+The loader prepares a program to run by loading it into memory.
+
+We used `ldd simple_program` to see the shared libraries needed by the program.
+
+- What is the job of the Linker?
+
+It connects object files and creates one executable program.
+
+- What is the job of the Loader?
+
+It loads the program into memory and makes the required libraries available.
