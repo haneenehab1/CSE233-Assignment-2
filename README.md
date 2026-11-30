@@ -93,7 +93,7 @@ Navigate to the project directory:
 cd CSE233-Assignment-2
 ```
 
-# Usage
+## Usage
 
 # 1. Compile All Programs
 
