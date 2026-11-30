@@ -66,7 +66,7 @@ CSE233-Assignment-2/
 
 # Installation
 
-# Requirements
+## Requirements
 
 Before running the programs, make sure the following tools are installed:
 
@@ -81,10 +81,10 @@ sudo apt update
 sudo apt install gcc make
 ```
 
-# Clone the Repository
+## Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/CSE233-Assignment-2.git
+git clone https://github.com/haneenehab1/CSE233-Assignment-2.git
 ```
 
 Navigate to the project directory:
