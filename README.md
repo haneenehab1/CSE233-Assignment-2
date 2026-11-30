@@ -18,6 +18,7 @@ It was developed as part of the CSE233 Operating Systems course at Alamein Inter
 - [Screenshots](#screenshots)
 - [License](#license)
 - [Author](#author)
+- [acknowledgments](#acknowledgments)
 
 # Features
 
